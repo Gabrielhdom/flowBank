@@ -512,3 +512,21 @@ a:hover {
         grid-template-columns: 1fr;
     }
 }
+/* Remove qualquer padding extra e define o fundo */
+.conteudo {
+    min-height: 100vh;
+    padding: 30px 20px 80px 20px;
+    box-sizing: border-box;
+    background-color: #f4f5f7;
+    width: 100%;
+}
+
+/* Cria um container para limitar a largura e centralizar na tela */
+.container-secao {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto; /* É essa linha que faz a mágica de centralizar sem quebrar o JS! */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
